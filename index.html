@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Text Portfolio | Priyanshu Kushwaha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-icon">✦</span> My Text Portfolio</a>
+  <span class="local-badge"><i></i> Saved on this device</span>
+</header>
+<main class="container">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="sparkle">✧</span> YOUR PERSONAL TEXT SPACE</div>
+      <h1>Welcome, <span>Priyanshu<br class="mobile-break"> Kushwaha</span> 👋</h1>
+      <p>Collect your thoughts. Keep your words organized.<br>Everything you write, beautifully in one place.</p>
+      <button class="primary-btn" id="openAdd"><span>＋</span> Create new text</button>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      <div class="floating-note note-back">✍️ <small>Ideas</small></div>
+      <div class="note-card"><div class="note-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><div class="note-lines"><b>Make your words</b><b class="gradient-text">✨ unforgettable</b><span></span><span></span><span class="short"></span></div><div class="note-star">✦</div></div>
+      <div class="floating-note note-front">💙 <small>Your space</small></div>
+    </div>
+  </section>
+  <section class="workspace">
+    <div class="section-heading">
+      <div><div class="eyebrow">YOUR COLLECTION</div><h2>My saved texts <span id="count" class="count">0</span></h2></div>
+      <div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search title or text…"></label>
+      <select id="categoryFilter" aria-label="Filter category"><option value="all">All categories</option></select></div>
+    </div>
+    <div id="cards" class="cards"></div>
+    <div id="empty" class="empty-state"><div class="empty-icon">✧</div><h3>Your text space is waiting</h3><p>Add your first text and start building your collection.</p><button class="secondary-btn" id="emptyAdd">＋ Add your first text</button></div>
+  </section>
+  <footer>Made with <span>♥</span> for Priyanshu Kushwaha <small>• Your texts stay in this browser</small></footer>
+</main>
+
+<div class="modal-backdrop" id="modal" aria-hidden="true">
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-btn" id="closeModal" aria-label="Close">×</button>
+    <div class="eyebrow">A NEW PAGE</div><h2 id="modalTitle">Create a text</h2><p class="modal-sub">Save a thought, note, or anything you want to remember.</p>
+    <form id="textForm">
+      <label>Title<input id="titleInput" maxlength="120" placeholder="Give your text a title…" required></label>
+      <label>Category<select id="categoryInput"><option>Personal</option><option>Study</option><option>Work</option><option>Ideas</option><option>English</option><option>Interview</option><option>Other</option></select></label>
+      <label>Your text<textarea id="bodyInput" rows="7" placeholder="Start writing here…" required></textarea></label>
+      <div class="modal-actions"><button type="button" class="secondary-btn" id="cancelBtn">Cancel</button><button type="submit" class="primary-btn" id="saveBtn">Save text ✦</button></div>
+    </form>
+  </section>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
